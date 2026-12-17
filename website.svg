@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="56" viewBox="0 0 150 56">
+  <defs>
+    <linearGradient id="website-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#35263d" />
+      <stop offset="100%" stop-color="#1f1924" />
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="148" height="54" rx="10" fill="url(#website-bg)" stroke="#634e70" stroke-width="1.5" />
+  <g transform="translate(16, 13) scale(1.25)" fill="none" stroke="#bfa6ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="10" />
+    <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+    <path d="M2 12h20" />
+  </g>
+  <text x="58" y="25" fill="#e6e8f0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400">Go to my</text>
+  <text x="58" y="43" fill="#bfa6ff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">Website</text>
+</svg>
