@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="182" height="56" viewBox="0 0 182 56">
+  <defs>
+    <linearGradient id="patreon-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b2025" />
+      <stop offset="100%" stop-color="#221518" />
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="180" height="54" rx="10" fill="url(#patreon-bg)" stroke="#6e444d" stroke-width="1.5" />
+  <rect x="17" y="14" width="5.5" height="28" rx="1" fill="#FF424D" />
+  <circle cx="34.5" cy="24" r="10" fill="#FF424D" />
+  <text x="58" y="25" fill="#e6e8f0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400">Support me on</text>
+  <text x="58" y="43" fill="#ff5e66" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">Patreon</text>
+</svg>
